@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axle Conde — Graphic Designer, Video Editor & AI Content Creator</title>
+  <meta
+    name="description"
+    content="Portfolio of Axle Conde — Graphic Designer, Video Editor, AI Content Creator, and BSIT Student at Technological University of the Philippines."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-top"></div>
+    <div class="glow glow-mid"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Axle Conde Home">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">AXLE<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a
+          href="https://axle-conde-portfolio.my.canva.site/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-cta"
+        >
+          Canva Portfolio
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open for Creative, AI Video &amp; Design Projects</span>
+          </div>
+
+          <h1 class="hero-title">
+            Axle Conde
+            <span class="hero-subtitle">
+              Graphic Designer, Video Editor &amp;
+              <span class="text-gradient">AI Content Creator</span>
+            </span>
+          </h1>
+
+          <p class="hero-description">
+            Producing high-impact e-commerce promotional videos with Google Flow, sharp visual
+            campaigns in Canva, and cohesive short-to-long-form storytelling in CapCut — backed by
+            a BSIT foundation at Technological University of the Philippines.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              Explore Selected Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a
+              href="https://axle-conde-portfolio.my.canva.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Live Canva Portfolio
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Connect Below</a>
+          </div>
+        </div>
+
+        <!-- Animated Metric Bar -->
+        <div class="metrics-grid reveal" data-delay="120">
+          <div class="metric-card">
+            <div class="metric-value">
+              <span class="counter" data-target="4">0</span><span class="accent">/day</span>
+            </div>
+            <div class="metric-label">AI Promo Videos Delivered</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">
+              <span>60–90</span><span class="accent">s</span>
+            </div>
+            <div class="metric-label">Short-Form Pacing Mastery</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">
+              <span class="counter" data-target="4">0</span><span class="accent"> mos</span>
+            </div>
+            <div class="metric-label">Google Flow Production</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">
+              <span class="counter" data-target="95">0</span><span class="accent"> GWA</span>
+            </div>
+            <div class="metric-label">Gerry Roxas &amp; Arts Awardee</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">01 / Featured Work</span>
+            <h2 class="section-title">Crafted for attention &amp; consistency.</h2>
+          </div>
+          <p class="section-lead">
+            Filter by discipline or jump directly to my full visual archive on Canva.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Work</button>
+          <button class="filter-btn" data-filter="ai-video" role="tab" aria-selected="false">AI Video</button>
+          <button class="filter-btn" data-filter="graphic-design" role="tab" aria-selected="false">Graphic Design</button>
+          <button class="filter-btn" data-filter="video-editing" role="tab" aria-selected="false">Video Editing</button>
+        </div>
+
+        <!-- Work Grid -->
+        <div class="work-grid" id="work-grid">
+          <article class="work-card reveal" data-category="ai-video">
+            <div class="work-card-top">
+              <span class="work-badge">AI Video</span>
+              <span class="work-meta">4 Videos / Day</span>
+            </div>
+            <h3 class="work-title">E-Commerce AI Promo Pipeline</h3>
+            <p class="work-desc">
+              End-to-end daily production of AI-powered product promos using Google Flow — from
+              prompt engineering and character continuity to voiceover integration and final polish.
+            </p>
+            <div class="work-tags">
+              <span>Google Flow</span>
+              <span>Prompt Engineering</span>
+              <span>Voiceover</span>
+            </div>
+            <div class="work-footer">
+              <a
+                href="https://axle-conde-portfolio.my.canva.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                View on Canva
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="video-editing">
+            <div class="work-card-top">
+              <span class="work-badge">Video Editing</span>
+              <span class="work-meta">60–90s Reels</span>
+            </div>
+            <h3 class="work-title">High-Volume Short-Form Edits</h3>
+            <p class="work-desc">
+              Fast-turnaround editing for four 60–90 second AI-generated videos daily, maintaining
+              tight pacing, retention hooks, and consistent visual quality across campaigns.
+            </p>
+            <div class="work-tags">
+              <span>CapCut</span>
+              <span>Pacing</span>
+              <span>Short-Form</span>
+            </div>
+            <div class="work-footer">
+              <a
+                href="https://axle-conde-portfolio.my.canva.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                View on Canva
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="graphic-design">
+            <div class="work-card-top">
+              <span class="work-badge">Graphic Design</span>
+              <span class="work-meta">Public Comms</span>
+            </div>
+            <h3 class="work-title">Provincial Student Org Campaigns</h3>
+            <p class="work-desc">
+              High-demand graphic assets and public communication materials designed for a
+              provincial student organization under tight term deadlines.
+            </p>
+            <div class="work-tags">
+              <span>Canva</span>
+              <span>Branding</span>
+              <span>Social Media</span>
+            </div>
+            <div class="work-footer">
+              <a
+                href="https://axle-conde-portfolio.my.canva.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                View on Canva
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="video-editing">
+            <div class="work-card-top">
+              <span class="work-badge">Video Editing</span>
+              <span class="work-meta">Storytelling</span>
+            </div>
+            <h3 class="work-title">Youth Council Vlogs &amp; Ad Spots</h3>
+            <p class="work-desc">
+              Translated community activities and youth council initiatives into polished vlogs,
+              campaign reels, and multi-format promotional advertisements.
+            </p>
+            <div class="work-tags">
+              <span>CapCut</span>
+              <span>Vlogs</span>
+              <span>Multi-Format</span>
+            </div>
+            <div class="work-footer">
+              <a
+                href="https://axle-conde-portfolio.my.canva.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                View on Canva
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="ai-video">
+            <div class="work-card-top">
+              <span class="work-badge">AI Video</span>
+              <span class="work-meta">Style Continuity</span>
+            </div>
+            <h3 class="work-title">Prompt-Engineered Brand Continuity</h3>
+            <p class="work-desc">
+              Refined structured Google Flow prompt systems to keep product representation,
+              characters, and visual tone cohesive across multi-part ad campaigns.
+            </p>
+            <div class="work-tags">
+              <span>Google Flow</span>
+              <span>Visual Consistency</span>
+              <span>AI Workflows</span>
+            </div>
+            <div class="work-footer">
+              <a
+                href="https://axle-conde-portfolio.my.canva.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                View on Canva
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="graphic-design">
+            <div class="work-card-top">
+              <span class="work-badge">Graphic Design</span>
+              <span class="work-meta">Visual Systems</span>
+            </div>
+            <h3 class="work-title">Social &amp; Campaign Visual Kits</h3>
+            <p class="work-desc">
+              Cohesive layouts, announcement graphics, and digital promotional collateral built for
+              fast readability and strong brand recall across social feeds.
+            </p>
+            <div class="work-tags">
+              <span>Canva</span>
+              <span>Typography</span>
+              <span>Campaigns</span>
+            </div>
+            <div class="work-footer">
+              <a
+                href="https://axle-conde-portfolio.my.canva.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                View on Canva
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-banner reveal">
+          <div>
+            <h3>Want to see the full visual reel &amp; design gallery?</h3>
+            <p>Browse my complete showcase of graphics and video work hosted on Canva.</p>
+          </div>
+          <a
+            href="https://axle-conde-portfolio.my.canva.site/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Open Canva Portfolio
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">02 / Experience</span>
+            <h2 class="section-title">Production speed without sacrificing craft.</h2>
+          </div>
+          <p class="section-lead">
+            Hands-on creative execution across AI video workflows, graphic design, and organizational storytelling.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>AI Content Creator <span class="role-divider">|</span> E-Commerce Product Promotion</h3>
+                  <p class="timeline-sub">Google Flow • Voiceover • Publish-Ready Assets</p>
+                </div>
+                <span class="timeline-badge">4 Months Hands-On</span>
+              </div>
+              <ul class="timeline-list">
+                <li>
+                  <strong>High-Volume Content Production:</strong> Deliver four AI-powered promotional videos daily, balancing production efficiency with consistent content quality.
+                </li>
+                <li>
+                  <strong>Visual Consistency &amp; Prompt Engineering:</strong> Refine Google Flow prompts to maintain cohesive product representation, character continuity, and visual style across campaigns.
+                </li>
+                <li>
+                  <strong>End-to-End Content Development:</strong> Transform e-commerce product concepts into publish-ready promotional assets through AI generation, voiceover development, and final editing.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Graphic Designer</h3>
+                  <p class="timeline-sub">Provincial Student Organization • Public Communications</p>
+                </div>
+                <span class="timeline-badge">Campaigns</span>
+              </div>
+              <ul class="timeline-list">
+                <li>
+                  <strong>High-Demand Campaign Production:</strong> Create graphic designs and short-form video materials for public campaigns, maintaining consistent output and meeting tight deadlines throughout each term.
+                </li>
+                <li>
+                  <strong>Public Communications:</strong> Support provincial student organization outreach with clear, brand-aligned visual messaging.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Video Editor</h3>
+                  <p class="timeline-sub">CapCut • Short-Form &amp; Long-Form Storytelling</p>
+                </div>
+                <span class="timeline-badge">Multi-Format</span>
+              </div>
+              <ul class="timeline-list">
+                <li>
+                  <strong>High-Volume Short-Form Editing:</strong> Edit four AI-generated videos daily, ranging from 60–90 seconds, while maintaining production consistency and quality.
+                </li>
+                <li>
+                  <strong>Organizational Storytelling:</strong> Produce vlogs, campaign videos, and advertisements for youth council initiatives, translating organizational activities into polished visual content.
+                </li>
+                <li>
+                  <strong>Multi-Format Editing:</strong> Adapt editing techniques, pacing, and visual storytelling across short-form and long-form projects to meet varying content objectives.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Education & Skills Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">03 / Background &amp; Toolkit</span>
+            <h2 class="section-title">Creative instinct meets technical curiosity.</h2>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Education Card -->
+          <div class="bento-card reveal">
+            <h3 class="bento-heading">Education &amp; Honors</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>BSIT College Student</h4>
+                  <span class="edu-tag">Current</span>
+                </div>
+                <p class="edu-org">Technological University of the Philippines</p>
+                <ul class="edu-notes">
+                  <li>Background in basic HTML and JavaScript</li>
+                  <li>Basic Web Dev Project deployed on GitHub</li>
+                </ul>
+              </div>
+
+              <div class="edu-divider"></div>
+
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>High School Graduate</h4>
+                  <span class="edu-tag">2025–2027</span>
+                </div>
+                <p class="edu-org">Lamo National Highschool</p>
+                <div class="honor-pills">
+                  <span class="honor-pill">GWA: 95</span>
+                  <span class="honor-pill">Gerry Roxas Awardee</span>
+                  <span class="honor-pill">Award in Arts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Card -->
+          <div class="bento-card reveal">
+            <h3 class="bento-heading">Skills &amp; Languages</h3>
+
+            <div class="skill-group">
+              <span class="skill-group-label">Technical Skills</span>
+              <div class="skill-chips">
+                <span class="chip chip-primary">Graphic Design (Canva)</span>
+                <span class="chip chip-primary">Video Editing (CapCut)</span>
+                <span class="chip chip-primary">AI-Assisted Workflows (Google Flow)</span>
+                <span class="chip chip-primary">HTML &amp; JavaScript</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <span class="skill-group-label">Personal Strengths</span>
+              <div class="skill-chips">
+                <span class="chip">Self-Directed Learning</span>
+                <span class="chip">Problem-Solving</span>
+                <span class="chip">Attention to Detail</span>
+                <span class="chip">Project Ownership</span>
+                <span class="chip">Clear Communication</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <span class="skill-group-label">Languages</span>
+              <div class="skill-chips">
+                <span class="chip chip-outline">English</span>
+                <span class="chip chip-outline">Filipino</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Redirect Footer -->
+  <footer class="site-footer section" id="contact">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-intro">
+          <span class="section-kicker">04 / Connect</span>
+          <h2 class="contact-title">Let’s create something sharp.</h2>
+          <p class="contact-desc">
+            Click any platform or contact link below to connect with me directly — whether it’s for
+            AI promotional videos, social campaigns, or video editing projects.
+          </p>
+          <div class="email-row">
+            <a href="mailto:adave1862@gmail.com" class="email-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>adave1862@gmail.com</span>
+            </a>
+            <button type="button" class="copy-btn" id="copy-email" data-copy="adave1862@gmail.com">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <!-- Required Redirect Links at Bottom of Portfolio -->
+        <div class="social-redirect-grid" aria-label="Direct Contact and Social Redirects">
+          <a
+            href="https://web.facebook.com/axle.dave.127"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="redirect-card"
+          >
+            <div class="redirect-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 4v2.2H8v3h2.5V21h3z" />
+              </svg>
+            </div>
+            <div class="redirect-info">
+              <span class="redirect-label">Facebook</span>
+              <span class="redirect-value">axle.dave.127</span>
+            </div>
+            <span class="redirect-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="tel:+639560660643"
+            class="redirect-card"
+          >
+            <div class="redirect-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="redirect-info">
+              <span class="redirect-label">Phone / Call</span>
+              <span class="redirect-value">+63 956 066 0643</span>
+            </div>
+            <span class="redirect-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/axle-dave-3a2263400/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="redirect-card"
+          >
+            <div class="redirect-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.92V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
+              </svg>
+            </div>
+            <div class="redirect-info">
+              <span class="redirect-label">LinkedIn</span>
+              <span class="redirect-value">Axle Dave</span>
+            </div>
+            <span class="redirect-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Axle Conde. Built with clean HTML, CSS &amp; JS.</p>
+        <div class="footer-bottom-links">
+          <a href="https://web.facebook.com/axle.dave.127" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="tel:+639560660643">+63 956 066 0643</a>
+          <a href="https://www.linkedin.com/in/axle-dave-3a2263400/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
